@@ -8,31 +8,33 @@
 
 **Path:** _StreamLine Spotlight (B2C) · RouteLogic Velocity (B2B) · my own initiative_
 
-_One line on why you picked it._
+Closely related to my line of work
 
 ## 2. The strategic crisis
 
 _The big-picture business risk. If the company does nothing for 12 months, what happens to its market position?_
 
-> If we do nothing for 12 months, the company will…
+>If we do nothing for 12 months, the company will likely lose its largest enterprise account. That would signal to the market that RouteLogic is the slow, bloated incumbent. Simpler competitors would use the loss as a reference case to pick off our mid-market fleets. Revenue would fall, and our "most powerful logistics OS" positioning would turn into a liability. In logistics, the fastest tool wins. We would be known for having the most features but not for helping crews move faster and non standardized workflows.
 
 ## 3. The moment of misery
 
 _The specific point where the product fails the user, forcing a manual workaround (Google, spreadsheets, group texts, a competitor)._
 
-> The user is currently forced to…
+User is not using the platform built by the company today  leading to less adoption
+
 
 ## 4. Problem hook
 
 _One urgent sentence fusing the business risk and the user pain, your pitch for why this is the most important thing to work on right now._
 
-> We must stop the churn of our largest enterprise accounts to leaner competitors by giving frontline dispatchers a fast, distraction-free way to re-plan routes in real time, so they never have to leave RouteLogic for a phone and a spreadsheet when minutes matter.
+We must stop the churn of our largest enterprise accounts to leaner competitors by giving frontline dispatchers a fast, distraction-free way to re-plan routes in real time, so they never have to leave RouteLogic for a phone and a spreadsheet when minutes matter.
+
 
 ## 5. Value proposition
 
 _Who it's for, the new value, and why it's urgent to launch now._
 
-> For **[who]**, we will **[value]** because **[urgent why]**.
+> Listen to end users and have a minimilastic version of app that delivers the value through standardized workflows and making day to day life easier for driver to manage
 
 ## 6. Cold-read self-review
 
@@ -40,9 +42,10 @@ _Read your hook back as a skeptical stakeholder. If you don't feel the urgency, 
 
 | Question | Your answer |
 |---|---|
-| Is the business risk high-stakes enough to justify a new initiative? | _____ |
-| Is the moment of misery systemic, or just an edge case? | _____ |
-| Does the value proposition actually remove the obstacle? | _____ |
+| Is the business risk high-stakes enough to justify a new initiative? | ___Yes__ |
+| Is the moment of misery systemic, or just an edge case? | ___Systemetic problem__ |
+| Does the value proposition actually remove the obstacle? | _It does allows the product to mature over time
+____ |
 
 ## 7. Finalized hypothesis _(complete in Module 3)_
 
