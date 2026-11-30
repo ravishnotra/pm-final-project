@@ -6,6 +6,11 @@
 
 ## Responses
 
-- **Feature with no strategic answer (why is this a 12-week priority?):** _(not filled in)_
-- **Feature that looks "correct" but has zero strategic weight:** _(not filled in)_
+- **Feature with no strategic answer (why is this a 12-week priority?):
+- **There's no clear evidence it improves hydration habits better than reminders, habit tracking, or goal setting
+
+- **Feature that looks "correct" but has zero strategic weight:**
+- Custom achievement badges linked to profile and themes
+
 - **V3 vs your Step 1 baseline — what changed, and was it your PM knowledge that forced usefulness?:** _(not filled in)_
+The AI did not become more strategic on its own. My added PM knowledge (JTBD, effort/impact analysis, monetization, and retention thinking) constrained the AI's output and turned it from feature generation into product reasoning. This demonstrates that the PM's role is defining the problem, evaluating trade-offs, and prioritizing outcomes, while the AI's role is accelerating the generation and organization of ideas.
