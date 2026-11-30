@@ -26,7 +26,7 @@ _The specific point where the product fails the user, forcing a manual workaroun
 
 _One urgent sentence fusing the business risk and the user pain, your pitch for why this is the most important thing to work on right now._
 
-> We must solve [business risk] by addressing [user pain]…
+> We must stop the churn of our largest enterprise accounts to leaner competitors by giving frontline dispatchers a fast, distraction-free way to re-plan routes in real time, so they never have to leave RouteLogic for a phone and a spreadsheet when minutes matter.
 
 ## 5. Value proposition
 
