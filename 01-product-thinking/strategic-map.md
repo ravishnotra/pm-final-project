@@ -9,6 +9,8 @@
 - **Feature with no strategic answer (why is this a 12-week priority?):
 - **There's no clear evidence it improves hydration habits better than reminders, habit tracking, or goal setting
 - If we redesign RouteLogic around the daily needs of dispatchers and fleet coordinators, while progressively exposing advanced enterprise capabilities only when needed, then we will increase operational productivity, improve user adoption, and reduce churn risk without sacrificing enterprise revenue.
+- <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/54b3c779-5b25-41f5-82d6-fb750593f939" />
+
 
 - **Feature that looks "correct" but has zero strategic weight:**
 - Custom achievement badges linked to profile and themes
