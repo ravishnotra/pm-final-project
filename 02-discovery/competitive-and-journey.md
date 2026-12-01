@@ -75,6 +75,8 @@ Simple to Learn	Complex to Navigate
 🎯 Velocity Strategy
 
 REMOVE NOISE → SURFACE ACTION → HIDE COMPLEXITY → ACCELERATE DECISIONS
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/c7a05b35-22f8-4cb9-927d-9770ab3be33f" />
+
 
 ⭐ North Star Metric
 
