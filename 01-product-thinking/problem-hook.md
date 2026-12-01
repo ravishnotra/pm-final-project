@@ -3,7 +3,39 @@
 > **Module 1 · ★ Deliverable 1.** Repo file `01-product-thinking/problem-hook.md` — part of your submission.
 > Do the lab in the **Module 1 · Exercise 2 Guide** (linked from the Module 1 deck), then click **⬇ Download .md** — it saves as this exact file. Commit it here.
 > It becomes the **Problem, Value & Hypothesis** slide of your Module 6 final deck. (Your Module 1 · Exercise 1 discovery map lands in `strategic-map.md`.)
+🚨 Problem Hook
 
+RouteLogic became the most powerful logistics platform by continuously adding features. However, the accumulation of compliance tools, reporting dashboards, and specialized workflows has increased complexity for the users who coordinate deliveries every day.
+
+As a result, fleet coordinators are spending more time navigating the system than solving operational problems, leading to declining adoption, slower decision-making, and growing interest in simpler competitors.
+
+The challenge is no longer adding capabilities. It's removing friction from the workflows that keep fleets moving.
+
+💡 Value Proposition
+
+RouteLogic Velocity delivers a role-based, exception-first experience that helps fleet coordinators identify and resolve delivery disruptions faster while keeping advanced enterprise capabilities available when needed.
+
+For Dispatchers
+
+✅ Faster decisions
+ ✅ Fewer clicks
+ ✅ Clear operational priorities
+ ✅ Reduced cognitive load
+
+For Enterprise Customers
+
+✅ Preserve compliance & reporting power
+ ✅ Improve frontline adoption
+ ✅ Reduce training effort
+ ✅ Increase retention & competitive advantage
+
+⭐ Strategic Bet
+
+Make operational speed the product.
+
+By surfacing only the tools needed for daily execution and moving enterprise complexity out of the way, RouteLogic can become the fastest logistics platform for real-time fleet operations.
+
+North Star Metric: Average Time to Resolve an Operational Exception.
 ## 1. Chosen scenario
 
 **Path:** _StreamLine Spotlight (B2C) · RouteLogic Velocity (B2B) · my own initiative_
