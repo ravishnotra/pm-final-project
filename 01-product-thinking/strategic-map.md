@@ -17,3 +17,5 @@
 
 - **V3 vs your Step 1 baseline — what changed, and was it your PM knowledge that forced usefulness?:** _(not filled in)_
 The AI did not become more strategic on its own. My added PM knowledge (JTBD, effort/impact analysis, monetization, and retention thinking) constrained the AI's output and turned it from feature generation into product reasoning. This demonstrates that the PM's role is defining the problem, evaluating trade-offs, and prioritizing outcomes, while the AI's role is accelerating the generation and organization of ideas.
+**Strategic Roadmap:**
+Transform RouteLogic from a feature-heavy logistics suite into an exception-first operational platform that helps frontline teams resolve disruptions faster while preserving enterprise-grade compliance, reporting, and governance capabilities.
