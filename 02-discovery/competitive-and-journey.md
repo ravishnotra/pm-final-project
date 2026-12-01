@@ -14,3 +14,70 @@
 - **Core frustration, where the process feels most "broken":** _(not filled in)_
 - **The evidence, a quote or behavior from the research:** _(not filled in)_
 - **Journey map, a shareable link or the map file you committed:** _(not filled in)_
+
+- 🔴 TODAY: Fleet Coordinator Journey
+
+🚚 Monitor Fleet
+ ⬇️
+ 📊 Navigate Multiple Dashboards
+ ⚠️ Information overload
+ ⬇️
+ 🔍 Search for Critical Exceptions
+ ⚠️ Issues buried among reports & admin data
+ ⬇️
+ 📞 Check Driver, Route & Delivery Information
+ ⚠️ Fragmented across multiple screens
+ ⬇️
+ 🖱️ Execute Corrective Actions
+ ⚠️ Too many clicks and decision points
+ ⬇️
+ ✅ Resolve Issue
+
+Business Impact
+
+❌ Slower response times
+ ❌ Declining dispatcher adoption
+ ❌ Increased training effort
+ ❌ Customers evaluating simpler competitors
+
+🟢 VELOCITY: Future-State Journey
+
+🚚 Monitor Fleet
+ ⬇️
+ ⚡ Exception-First Dashboard
+ ✅ Issues surfaced immediately
+ ⬇️
+ 🔍 Unified Operational View
+ ✅ Driver, route & delivery context together
+ ⬇️
+ 🎯 Recommended Next Action
+ ✅ Faster decision-making
+ ⬇️
+ 🖱️ One-Click Operational Actions
+ ✅ Reduced workflow friction
+ ⬇️
+ ✅ Resolve Issue Faster
+
+Business Impact
+
+✅ Faster exception resolution
+ ✅ Higher frontline adoption
+ ✅ Reduced cognitive load
+ ✅ Improved customer retention
+
+Why Simpler Competitors Are Winning
+Competitors	RouteLogic Today
+Fast	Powerful
+Focused on Dispatch	Focused on Features
+Exception-Driven	Administration-Driven
+Action-Oriented	Information-Oriented
+Simple to Learn	Complex to Navigate
+🎯 Velocity Strategy
+
+REMOVE NOISE → SURFACE ACTION → HIDE COMPLEXITY → ACCELERATE DECISIONS
+
+⭐ North Star Metric
+
+Average Time to Resolve an Operational Exception
+
+Customers are not asking for fewer capabilities. They are asking for fewer obstacles between identifying a problem and resolving it.
