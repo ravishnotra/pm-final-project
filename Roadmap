@@ -1,0 +1,42 @@
+# Feature Roadmap, Module 4 · RouteLogic Velocity
+
+**Team:** 2 engineers + 1 designer + 1 CS lead
+
+## Strategic anchors
+- **Persona:** Driver
+- **Primary metric:** Average Time to Resolve an Operational Exception
+- **Moment of misery:** **Moment of misery / red flag #1 (e.g., “user gave up after 3 tries”):** UXR-01 · Diego, delivery driver, 3 yrs "To mark a stop delivered I tap through three screens. In the rain, at a doorstep, with a package in one hand. I've started just texting my dispatcher instead." - **Moment of misery / red flag #2:** UXR-04 · Ops manager, enterprise account "It does everything, which is the problem. My frontline people use maybe 5% of it and can't find that 5%. We're evaluating a leaner competitor that just does routing well." - **Moment of misery / red flag #3:** UXR-12 · Driver focus group (aggregate) "Five of seven drivers keep a paper manifest 'just in case the app dies.' All seven said speed of the core actions matters more than any new feature."
+- **Guardrail:** Manager Reporting CSAT (Customer Satisfaction Score)
+
+## Scoring
+| Feature | Value | Effort | Quadrant | Decision | Rationale |
+|---|---|---|---|---|---|
+| B1 One-Click Compliance Checklist | 5 | 2 | Quick Win | Now | Directly removes the largest measured compliance bottleneck (14.6 min) and best supports the pilot goal of reducing exception-resolution time. |
+| B2 Smart Daily Report Auto-Fill | 3 | 4 | Time Sinker | Cut | Potential productivity gain, but AI accuracy, trust, and review flows create too much risk for a 4-week pilot. |
+| B3 Shift Handoff Wizard | 3 | 2 | Fill-In | Later | Validated user pain point that reduces operational gaps and improves continuity during exception handling. |
+| B4 Mobile-First Coordinator Dashboard | 4 | 5 | Major Project | Next | Broad redesign effort that threatens pilot scope and does not focus narrowly on compliance friction. |
+| B5 Step Progress Indicator | 2 | 1 | Fill-In | Later | Extremely low effort and helps workflow completion, making it a worthwhile add-on to B1 and B3. |
+| B6 Driver Alert Notifications | 4 | 3 | Major Project | Next | Directly benefits drivers and operational responsiveness, but requires notification infrastructure and workflow integration. |
+| B7 Contextual AI ETA Display | 3 | 4 | Time Sinker | Cut | Current adoption is only 11%; first understand the adoption problem before investing further in AI. |
+| B8 Fleet Analytics Manager View | 2 | 4 | Time Sinker | Cut | Sales-driven reporting value with little evidence that it improves driver outcomes or compliance friction. |
+| B9 Compliance Audit Trail Export | 2 | 2 | Fill-In | Later | Supports audits and legal needs but does not materially improve day-to-day exception resolution or driver satisfaction. |
+| B10 In-App Coordinator Training | 2 | 3 | Time Sinker | Cut | Training should not be prioritized over simplifying the workflow itself during a constrained pilot. |
+
+## Roadmap
+### NOW, Pilot (4 weeks, 3 accounts)
+- **B1 One-Click Compliance Checklist**, Directly removes the largest measured compliance bottleneck (14.6 min) and best supports the pilot goal of reducing exception-resolution time.
+
+### NEXT, GA Release (weeks 5-8)
+- **B4 Mobile-First Coordinator Dashboard**, Broad redesign effort that threatens pilot scope and does not focus narrowly on compliance friction.
+- **B6 Driver Alert Notifications**, Directly benefits drivers and operational responsiveness, but requires notification infrastructure and workflow integration.
+
+### LATER, backlog
+- **B3 Shift Handoff Wizard**, Validated user pain point that reduces operational gaps and improves continuity during exception handling.
+- **B5 Step Progress Indicator**, Extremely low effort and helps workflow completion, making it a worthwhile add-on to B1 and B3.
+- **B9 Compliance Audit Trail Export**, Supports audits and legal needs but does not materially improve day-to-day exception resolution or driver satisfaction.
+
+### ✂ Cut List
+- **B2 Smart Daily Report Auto-Fill**, Potential productivity gain, but AI accuracy, trust, and review flows create too much risk for a 4-week pilot.
+- **B7 Contextual AI ETA Display**, Current adoption is only 11%; first understand the adoption problem before investing further in AI.
+- **B8 Fleet Analytics Manager View**, Sales-driven reporting value with little evidence that it improves driver outcomes or compliance friction.
+- **B10 In-App Coordinator Training**, Training should not be prioritized over simplifying the workflow itself during a constrained pilot.
