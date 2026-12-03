@@ -130,3 +130,5 @@ With One-Click Compliance Checklist, RouteLogic transforms compliance from a mul
 
 ---
 **Builder hook:** Build a working prototype based on this PRD. Use the User Story as the core flow, Functional Requirements as build constraints, and prioritize speed and clarity over visual complexity.
+
+Prototype: https://claude.ai/artifact/P8vpqeXe9R4ytDKRj7ZKVx
